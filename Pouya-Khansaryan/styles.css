@@ -1,0 +1,30 @@
+body { 
+    font-family: Arial, sans-serif; 
+    padding: 20px; 
+}
+
+.form-group { 
+    margin-bottom: 15px; 
+}
+
+label { 
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: bold; 
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Base style for error messages */
+.error { 
+    color: red; 
+    font-size: 0.9em; 
+    margin-top: 5px; 
+    min-height: 1.2em; /* Prevents layout jumps when errors appear */
+}
